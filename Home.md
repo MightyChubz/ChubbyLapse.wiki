@@ -1,0 +1,3 @@
+# Welcome to the ChubbyLapse wiki!
+
+This will be a proper introduction to using ChubbyLapse and understanding the harder sections of this software. What I plan to teach for this is the basic usage of the software, quickly grasping the quirks and flow of how this software works, and teaching the language basics of the config file. So with that out of the way, enjoy the wiki and what it has to teach.
